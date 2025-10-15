@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 1250px;
+    margin: 0 auto;
+}
+
+header{
+    background-color: black;
+}
+
+nav{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    font-family: Inter;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.ota1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+
+
+.ota2 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.ota2 .card1 {
+    width: 390px;
+}
+
+h1{
+    font-family: Inter;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 88px;
+    text-align: center;
+
+    margin-top: 114px;
+    margin-bottom: 114px;
+}
+
+footer{
+    background-color: black;
+}
+
+
+
